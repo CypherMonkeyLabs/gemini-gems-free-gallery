@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+# Editors
+.vscode/
+.idea/
+*.swp
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+# Build & test output
+test-results/
+playwright-report/
+*.log
+# Local env — never commit secrets
+.env
+.env.*
+!.env.example
+.vercel/
